@@ -57,10 +57,6 @@ Puis, dans Jupyter : *Noyau → Redémarrer et tout exécuter*. Le notebook lit 
 - **Mohamed Jagdal :** Création du dépôt GitHub (`stats-exploratoires-jagdal-chabour`), remplissage du formulaire de choix de jeu, Partie 0 (présentation des données, source/licence, dictionnaire des variables et questions de départ), Partie 1 (préparation, conversion des types, gestion des doublons, valeurs manquantes et valeurs nulles) et Partie 3 (analyse des variables qualitatives et traitement des modalités rares).
 - **Samy Chabour :** Partie 2 (analyse des variables quantitatives, indicateurs de position/dispersion, histogrammes, boxplots et Q-Q plot), Partie 4 (croisements des trois types et discussion de la variable confondante), Partie 5 (tests statistiques de Welch et du χ² avec taille d'effet + test par permutation), Partie 6 (conclusion chiffrée et limites) et relecture finale du `README.md`.
 
-## Usage de l'IA
-
-Un assistant IA (Gemini) a été utilisé pour aider à structurer le notebook selon les étapes du cours, vérifier la syntaxe Python (`pandas`, `matplotlib`, `seaborn`, `scipy`, `statsmodels`) pour les graphiques et tests statistiques, et relire la mise en forme du `README.md`. Claude a ensuite été utilisé pour vérifier la conformité du rendu aux consignes, adapter le chargement et les noms de variables au fichier du catalogue (`catalogue/bechdel/donnees.csv`) et signaler une erreur de chiffres dans la discussion de la variable confondante (partie 4), que nous avons corrigée. Claude a aussi installé les bibliothèques, exécuté le notebook en entier et préparé les commits de mise en forme du dépôt. Pour suivre les noms de colonnes du fichier du catalogue, Claude a reformulé les paragraphes de la partie 1 (préparation) et de la partie 3 (modalités rares), et ajouté une nuance sur les années 1970–1980 dans la partie 4. Les autres interprétations ont été rédigées par nous. Nous avons relu et vérifié l'ensemble des chiffres et des modifications.
-
 ## Sources
 
 - Données : FiveThirtyEight. *The Dollar-And-Cents Case Against Hollywood's Exclusion of Women*, données `bechdel/movies.csv`. https://github.com/fivethirtyeight/data. Licence CC BY 4.0.
