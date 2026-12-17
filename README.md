@@ -57,6 +57,10 @@ Puis, dans Jupyter : *Noyau → Redémarrer et tout exécuter*. Le notebook lit 
 - **Mohamed Jagdal :** Création du dépôt GitHub (`stats-exploratoires-jagdal-chabour`), remplissage du formulaire de choix de jeu, Partie 0 (présentation des données, source/licence, dictionnaire des variables et questions de départ), Partie 1 (préparation, conversion des types, gestion des doublons, valeurs manquantes et valeurs nulles) et Partie 3 (analyse des variables qualitatives et traitement des modalités rares).
 - **Samy Chabour :** Partie 2 (analyse des variables quantitatives, indicateurs de position/dispersion, histogrammes, boxplots et Q-Q plot), Partie 4 (croisements des trois types et discussion de la variable confondante), Partie 5 (tests statistiques de Welch et du χ² avec taille d'effet + test par permutation), Partie 6 (conclusion chiffrée et limites) et relecture finale du `README.md`.
 
+- ## Usage de l'IA
+
+Un assistant IA (Gemini) a été utilisé pour structurer le notebook et corriger la syntaxe Python des graphiques et des tests. Claude a été utilisé pour vérifier la conformité du rendu aux consignes, adapter les noms de variables au fichier du catalogue et signaler une erreur de chiffres dans la partie 4, que nous avons corrigée. Claude avait aussi reformulé certains paragraphes des parties 1, 3 et 4 : nous les avons réécrits nous-mêmes. Toutes les interprétations finales sont les nôtres
+
 ## Sources
 
 - Données : FiveThirtyEight. *The Dollar-And-Cents Case Against Hollywood's Exclusion of Women*, données `bechdel/movies.csv`. https://github.com/fivethirtyeight/data. Licence CC BY 4.0.
